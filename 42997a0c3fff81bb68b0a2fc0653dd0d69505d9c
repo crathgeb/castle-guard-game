@@ -1,0 +1,27 @@
+.claude/skills/castle-guard/SKILL.md
+  175c23efd1b158f9 15,19
+CLAUDE.md
+  175c23efd1b158f9 9-10,14
+README.md
+  175c23efd1b158f9 26,60-61,68,90-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "42997a0c3fff81bb68b0a2fc0653dd0d69505d9c",
+  "prompts": {
+    "175c23efd1b158f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "25acddbc-90e3-4de6-845a-a05d0a007ccf",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Christopher Rathgeb",
+      "messages": [],
+      "total_additions": 11,
+      "total_deletions": 12,
+      "accepted_lines": 11,
+      "overriden_lines": 0
+    }
+  }
+}
