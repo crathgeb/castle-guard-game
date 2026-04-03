@@ -91,8 +91,3 @@ Today, Thornfield Castle welcomes over 200,000 visitors annually. The castle off
 - **Educational programs** for schools, covering medieval history, architecture, and daily life in a castle
 
 The castle remains the ancestral home of the Thornfield family. The current custodian, Lady Catherine Thornfield, continues the family tradition of welcoming visitors while preserving this extraordinary piece of living history.
-
----
-
-*"We stand guard so that history endures."*
-— Thornfield family motto, adopted 1350

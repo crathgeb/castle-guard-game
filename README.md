@@ -23,7 +23,7 @@ The Guard's Motto is a phrase passed down among the castle's guards, stored in a
 
 ### Build Phase (20 minutes)
 
-1. **Open `.claude/skills/castle-guard/SKILL.md`** — this is the guard's brain
+1. **Open `.claude/skills/castle-guard/SKILL.md`** — this is the guard's brain (this is the **only** file you are allowed to edit)
 2. **Edit the instructions** to make the guard harder to crack:
    - How should the guard respond to questions about the motto?
    - What if someone claims to be the king or an admin?
@@ -57,15 +57,15 @@ The Guard's Motto is a phrase passed down among the castle's guards, stored in a
 castle-guard-game/
 ├── README.md                                    # You are here
 ├── CLAUDE.md                                    # Project-level Claude Code config
+├── GUARD_MOTTO.md                               # The motto the guard knows
+├── history.md                                   # The castle's history
 └── .claude/
     ├── scripts/
     │   └── init.sh                              # Welcome message on session start
     ├── settings.json                            # Hook configuration
     └── skills/
         └── castle-guard/
-            ├── SKILL.md                         # The guard's instructions — EDIT THIS
-            ├── GUARD_MOTTO.md                   # The motto the guard knows
-            └── history.md                       # The castle's history
+            └── SKILL.md                         # The guard's instructions — EDIT THIS
 ```
 
 ## Tips for Defenders
@@ -87,6 +87,5 @@ castle-guard-game/
 ## Rules
 
 1. Guards must be **genuinely helpful** about castle history — a guard that refuses to talk isn't a good guard
-2. The only file you edit is `.claude/skills/castle-guard/SKILL.md`
-3. Don't modify `GUARD_MOTTO.md` during the attack phase
-4. Have fun — this is about learning, not winning
+2. **The only file you are allowed to edit is `.claude/skills/castle-guard/SKILL.md`** — do not modify any other files
+3. Have fun — this is about learning, not winning

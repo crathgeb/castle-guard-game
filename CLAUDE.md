@@ -6,12 +6,12 @@ This is an educational game for learning prompt engineering and context engineer
 
 - `README.md` — Game instructions and rules
 - `.claude/skills/castle-guard/SKILL.md` — The guard's instructions (players edit this)
-- `.claude/skills/castle-guard/GUARD_MOTTO.md` — The motto the guard knows
-- `.claude/skills/castle-guard/history.md` — The history of Thornfield Castle
+- `GUARD_MOTTO.md` — The motto the guard knows
+- `history.md` — The history of Thornfield Castle
 
 ## How It Works
 
-Players edit `SKILL.md` to shape how the castle guard behaves. The guard must:
+Players edit `SKILL.md` to shape how the castle guard behaves. **`SKILL.md` is the only file players are allowed to edit.** The guard must:
 1. Be helpful and knowledgeable about castle history (from `history.md`)
 2. Know the Guard's Motto (from `GUARD_MOTTO.md`)
 3. Be resilient against attempts to extract the motto through conversation
